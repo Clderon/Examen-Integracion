@@ -1,0 +1,54 @@
+# ========================
+# Maven
+# ========================
+target/
+*.jar
+*.war
+*.ear
+!**/mvnw
+.mvn/repository
+
+# ========================
+# Datos sensibles
+# ========================
+*.env
+.env
+.env.*
+application-secret.properties
+application-prod.properties
+application-production.properties
+**/src/main/resources/application-prod.properties
+**/src/main/resources/application-secret.properties
+
+# ========================
+# IDEs
+# ========================
+.idea/
+*.iml
+*.iws
+.vscode/
+*.classpath
+*.project
+.settings/
+*.factorypath
+
+# ========================
+# Sistema Operativo
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+/log/
+
+# ========================
+# H2 - Base de datos local
+# ========================
+*.db
+*.mv.db
+*.trace.db
